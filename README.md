@@ -20,6 +20,5 @@ Python (pandas, statsmodels, GeoPandas, xarray) · Google Earth Engine · QGIS �
 ## Find my work
 
 - Policy evaluation portfolio · [satellite-econometrics-portfolio.vercel.app](https://satellite-econometrics-portfolio.vercel.app)
-- Earth observation portfolio · [geospatial-portfolio-three.vercel.app](https://geospatial-portfolio-three.vercel.app)
 - Preprints on EarthArXiv, code and data on Zenodo
 - ORCID · [0009-0002-5683-5966](https://orcid.org/0009-0002-5683-5966)
