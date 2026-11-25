@@ -1,6 +1,6 @@
 # Sakshi Maske
 
-I work on Earth observation and policy evaluation. My studies test drought triggers, coastal setbacks and climate laws against satellite data and the ground, using quasi-experimental methods and fieldwork. Most come with their data, code and a development log that records what I corrected along the way.
+I study environmental policy with satellite data. I test whether a rule does what it is meant to do on the ground, like a drought trigger, a coastal setback or a climate law. I use quasi-experimental methods, check results against field records and official documents, and keep a development log of everything I corrected.
 
 ## Studies
 
