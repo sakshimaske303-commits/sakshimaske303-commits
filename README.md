@@ -1,6 +1,6 @@
 # Sakshi Maske
 
-I study environmental policy with satellite data. I test whether a rule does what it is meant to do on the ground, like a drought trigger, a coastal setback or a climate law. I use quasi-experimental methods, check results against field records and official documents, and keep a development log of everything I corrected.
+I study environmental policy with satellite data. I test whether a rule does what it is meant to do on the ground, like a drought trigger, a coastal setback or a climate law. I use quasi-experimental methods, check results against field records and official documents, and keep a development log of everything I corrected. I have been working on these questions since late 2024 and began releasing the studies openly in June 2026, once each one had been checked end to end.
 
 ## Studies
 
